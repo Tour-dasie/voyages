@@ -2,7 +2,7 @@
    1) Notifications push (appli fermée)
    2) Mode hors-ligne : met en cache l'appli + ses ressources pour consulter sans réseau */
 importScripts('security.js');
-const CACHE = 'voyages-v39';
+const CACHE = 'voyages-v40';
 
 /* Ressources internes (même domaine) */
 const CORE = [
